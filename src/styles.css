@@ -454,7 +454,7 @@ body {
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s;
-  display: inline-flex;
+
   align-items: center;
   gap: 0.5rem;
 }
